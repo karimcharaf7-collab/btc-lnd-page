@@ -1,0 +1,96 @@
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+
+    color: white;
+
+    /* THE BACKGROUND MAGIC */
+
+    background-color: #222; /* Backup color */
+
+    background-image: url('bg.jpg'); 
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed; /* Keeps image still while scrolling */
+
+    background-repeat: no-repeat;
+
+}
+
+section {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+/* Semi-transparent overlays so image shows through */
+
+.hero-section { background-color: rgba(0, 0, 0, 0.3); }
+
+.details-section { background-color: rgba(0, 0, 0, 0.6); }
+
+.checkout-section { background-color: rgba(0, 0, 0, 0.5); }
+
+h1 { font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 10px; }
+
+h2 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 10px; }
+
+p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px auto; line-height: 1.6; }
+
+.scroll-btn, .buy-btn {
+
+    display: inline-block;
+
+    padding: 15px 40px;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+    color: white;
+
+    background-color: #ff4757;
+
+    border: none;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+.scroll-btn:hover, .buy-btn:hover {
+
+    background-color: #ff6b81;
+
+    transform: scale(1.05);
+
+}
+ 
