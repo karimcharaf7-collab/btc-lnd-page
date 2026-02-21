@@ -14,21 +14,20 @@ body {
 
     color: white;
 
-    /* THE BACKGROUND MAGIC */
+    /* THE IMPROVED BACKGROUND */
 
-    background-color: #222; /* Backup color */
+    background-image: url('bg.jpg.jpg'); /* Use your exact filename */
 
-    background-image: url('bg.jpg'); 
+    background-size: contain;           /* Changed from 'cover' to 'contain' */
 
-    background-size: cover;
+    background-position: top center;    /* Starts the image at the top */
 
-    background-position: center;
+    background-repeat: repeat-y;        /* Repeats the image as you scroll down */
 
-    background-attachment: fixed; /* Keeps image still while scrolling */
-
-    background-repeat: no-repeat;
+    background-color: #000;             /* Fills any gaps with black */
 
 }
+ 
 
 section {
 
@@ -93,4 +92,5 @@ p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px auto; line-height: 
     transform: scale(1.05);
 
 }
+
  
